@@ -1,8 +1,8 @@
 # Homebrew cask for the Selara menu-bar app. Rendered by
 # scripts/release/render-homebrew.sh at release time; @TOKENS@ are replaced.
 cask "selara" do
-  version "0.8.0"
-  sha256 "519ef2df8312cb771d4a3c96deaef0d9a9c830a3d2ecda61506f1e027e889328"
+  version "0.8.1"
+  sha256 "9be6ad1b5928a48b4152daf9de112b74e479961df9f6b2d3a117ff1f539a1008"
 
   url "https://github.com/snowopsdev/selara/releases/download/v#{version}/Selara-#{version}-macos-arm64.dmg"
   name "Selara"

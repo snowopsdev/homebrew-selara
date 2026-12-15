@@ -3,13 +3,13 @@
 class Selara < Formula
   desc "CLI for Selara, the hotkey-driven LLM writing assistant"
   homepage "https://github.com/snowopsdev/selara"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/snowopsdev/selara/releases/download/v#{version}/selara-#{version}-macos-arm64.tar.gz"
-      sha256 "706f9dfe9766ec0632bfb75e80787fd67c9796575d91d1e46b232f9745840cce"
+      sha256 "b994edb828beaee4a8c691f1a2d66ddbd857402fbb8df37b635dbbbde76688fa"
     end
   end
 
